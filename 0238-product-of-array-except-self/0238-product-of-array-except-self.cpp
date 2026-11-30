@@ -4,25 +4,22 @@ public:
     vector<int> productExceptSelf(vector<int>& nums) {
         int n = nums.size();
 
-        // Step 1: Calculate prefix products
-        vector<int> prefixProd(n, 1);
+        // Step 1: Store prefix products in answer
+        vector<int> answer(n, 1);
 
         for (int i = 1; i < n; i++) {
-            prefixProd[i] = prefixProd[i - 1] * nums[i - 1];
+            answer[i] = answer[i - 1] * nums[i - 1];
         }
 
         // Step 2: Calculate suffix products
-        vector<int> suffixProd(n, 1);
+        int suffixProd = 1;
 
-        for (int i = n - 2; i >= 0; i--) {
-            suffixProd[i] = suffixProd[i + 1] * nums[i + 1];
-        }
+        for (int i = n - 1; i >= 0; i--) {
+            // Multiply prefix and suffix products
+            answer[i] *= suffixProd;
 
-        // Step 3: Multiply prefix and suffix products
-        vector<int> answer(n);
-
-        for (int i = 0; i < n; i++) {
-            answer[i] = prefixProd[i] * suffixProd[i];
+            // Update suffix product for the next index
+            suffixProd *= nums[i];
         }
 
         return answer;
