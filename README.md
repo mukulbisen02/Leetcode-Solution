@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0033-search-in-rotated-sorted-array) |
@@ -102,6 +103,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0061-rotate-list](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0061-rotate-list) |
@@ -227,6 +229,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0409-longest-palindrome) |
 | [0502-ipo](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0502-ipo) |
 | [0630-course-schedule-iii](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0630-course-schedule-iii) |
