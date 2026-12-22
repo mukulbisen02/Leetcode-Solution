@@ -171,6 +171,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0152-maximum-product-subarray) |
@@ -207,6 +208,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0022-generate-parentheses) |
 | [0383-ransom-note](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0409-longest-palindrome) |
@@ -227,6 +229,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0022-generate-parentheses) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -298,4 +301,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0509-fibonacci-number) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/mukulbisen02/Leetcode-Solution/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
