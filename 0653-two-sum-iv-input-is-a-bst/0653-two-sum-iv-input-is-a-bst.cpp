@@ -11,27 +11,81 @@
  */
 class Solution {
 public:
-    bool findTarget(TreeNode* root, int k) {
-        // Flatten BST into sorted list via inorder traversal
-        vector<int> sorted;
-        inorder(root, sorted);
+    stack<TreeNode*> asc;
+    stack<TreeNode*> desc;
 
-        // Two-pointer search on the sorted list
-        int left = 0, right = sorted.size() - 1;
-        while (left < right) {
-            int sum = sorted[left] + sorted[right];
-            if (sum == k) return true;
-            if (sum < k) left++;
-            else right--;
+    // Get next smallest node
+    TreeNode* getSmaller() {
+        if (asc.empty()) return nullptr;
+
+        TreeNode* small = asc.top();
+        asc.pop();
+
+        TreeNode* rightChild = small->right;
+
+        while (rightChild != nullptr) {
+            asc.push(rightChild);
+            rightChild = rightChild->left;
         }
-        return false;
+
+        return small;
     }
 
-private:
-    void inorder(TreeNode* node, vector<int>& sorted) {
-        if (node == nullptr) return;
-        inorder(node->left, sorted);
-        sorted.push_back(node->val);
-        inorder(node->right, sorted);
+    // Get next largest node
+    TreeNode* getGreater() {
+        if (desc.empty()) return nullptr;
+
+        TreeNode* big = desc.top();
+        desc.pop();
+
+        TreeNode* leftChild = big->left;
+
+        while (leftChild != nullptr) {
+            desc.push(leftChild);
+            leftChild = leftChild->right;
+        }
+
+        return big;
+    }
+
+    bool findTarget(TreeNode* root, int k) {
+        if (root == nullptr) return false;
+
+        // Initialize ascending stack
+        TreeNode* left = root;
+
+        while (left != nullptr) {
+            asc.push(left);
+            left = left->left;
+        }
+
+        // Initialize descending stack
+        TreeNode* right = root;
+
+        while (right != nullptr) {
+            desc.push(right);
+            right = right->right;
+        }
+
+        // Two Pointers
+        TreeNode* i = getSmaller();
+        TreeNode* j = getGreater();
+
+        while (i != nullptr && j != nullptr && i->val < j->val) {
+
+            int sum = i->val + j->val;
+
+            if (sum == k) {
+                return true;
+            }
+            else if (sum < k) {
+                i = getSmaller();
+            }
+            else {
+                j = getGreater();
+            }
+        }
+
+        return false;
     }
 };
